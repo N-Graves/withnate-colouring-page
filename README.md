@@ -1,5 +1,7 @@
 # withnate-colouring-page
 
+[![CI](https://github.com/N-Graves/withnate-colouring-page/actions/workflows/ci.yml/badge.svg)](https://github.com/N-Graves/withnate-colouring-page/actions/workflows/ci.yml)
+
 Turn a photo into a colouring page: black outlines on white paper, with a detail slider, and a
 download laid out on A4 at 300 dpi ready to print.
 
